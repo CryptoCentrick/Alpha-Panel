@@ -18,7 +18,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.className} bg-zinc-950 text-white antialiased`}>
+      <body
+        className={`${inter.className} min-h-screen bg-zinc-950 text-white antialiased`}
+      >
         <ThemeProvider>
           <Navbar />
           <main className="min-h-screen">{children}</main>
